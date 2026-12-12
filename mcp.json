@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "search-console": {
+      "url": "https://saveyourclicks.com/mcp/gsc"
+    },
+    "google-analytics": {
+      "url": "https://saveyourclicks.com/mcp/ga4"
+    },
+    "google-ads": {
+      "url": "https://saveyourclicks.com/mcp/gads"
+    }
+  }
+}

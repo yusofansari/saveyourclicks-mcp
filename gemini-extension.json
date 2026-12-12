@@ -1,0 +1,16 @@
+{
+  "name": "saveyourclicks-mcp",
+  "version": "1.0.0",
+  "description": "Free hosted MCP connectors for Google Search Console, Google Analytics 4 and Google Ads: reports, URL Inspection, AI Overviews data, confirmed Google Ads changes and a free ChatGPT visibility check.",
+  "mcpServers": {
+    "search-console": {
+      "httpUrl": "https://saveyourclicks.com/mcp/gsc"
+    },
+    "google-analytics": {
+      "httpUrl": "https://saveyourclicks.com/mcp/ga4"
+    },
+    "google-ads": {
+      "httpUrl": "https://saveyourclicks.com/mcp/gads"
+    }
+  }
+}
