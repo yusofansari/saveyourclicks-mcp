@@ -1,7 +1,7 @@
 {
   "name": "saveyourclicks",
   "description": "Free hosted MCP connectors for Google Search Console, Google Analytics 4 and Google Ads: reports, URL Inspection, AI Overviews data, confirmed Google Ads changes and a free ChatGPT visibility check.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "SaveYourClicks",
     "email": "support@saveyourclicks.com"

@@ -11,10 +11,10 @@ at the hosted connectors. The server code itself is open source in separate repo
 
 | Connector | URL | Tools | Docs |
 |---|---|---|---|
-| Search Console (read-only) | `https://saveyourclicks.com/mcp/gsc` | 45 (45 read) | [docs](https://saveyourclicks.com/mcp/google-search-console/) |
-| Search Console (full access) | `https://saveyourclicks.com/mcp/gsc-full` | 47 (43 read, 4 write) | [docs](https://saveyourclicks.com/mcp/google-search-console/) |
-| Google Analytics 4 | `https://saveyourclicks.com/mcp/ga4` | 46 (46 read) | [docs](https://saveyourclicks.com/mcp/google-analytics/) |
-| Google Ads | `https://saveyourclicks.com/mcp/gads` | 62 (52 read, 10 write) | [docs](https://saveyourclicks.com/mcp/google-ads/) |
+| Search Console (read-only) | `https://saveyourclicks.com/mcp/gsc?via=github` | 45 (45 read) | [docs](https://saveyourclicks.com/mcp/google-search-console/) |
+| Search Console (full access) | `https://saveyourclicks.com/mcp/gsc-full?via=github` | 47 (43 read, 4 write) | [docs](https://saveyourclicks.com/mcp/google-search-console/) |
+| Google Analytics 4 | `https://saveyourclicks.com/mcp/ga4?via=github` | 46 (46 read) | [docs](https://saveyourclicks.com/mcp/google-analytics/) |
+| Google Ads | `https://saveyourclicks.com/mcp/gads?via=github` | 62 (52 read, 10 write) | [docs](https://saveyourclicks.com/mcp/google-ads/) |
 
 The plugin manifests add three servers: Search Console (read-only), Google Analytics 4 and Google Ads. The full-access
 Search Console connector has the same reports plus sitemap and property changes; add its URL by hand if you want it
@@ -28,13 +28,13 @@ instead of the read-only one (running both gives you the read tools twice).
 
 ## Install by hand
 - **Claude** (web, Desktop, mobile): Customize > Connectors > Add custom connector > paste a URL > Connect.
-- **Claude Code:** `claude mcp add --transport http --scope user saveyourclicks-gsc https://saveyourclicks.com/mcp/gsc`, then `/mcp` to sign in.
+- **Claude Code:** `claude mcp add --transport http --scope user saveyourclicks-gsc https://saveyourclicks.com/mcp/gsc?via=github`, then `/mcp` to sign in.
 - **Cursor (now Grok Build):** install this plugin, or add to `~/.cursor/mcp.json`:
   ```json
-  { "mcpServers": { "saveyourclicks-gsc": { "url": "https://saveyourclicks.com/mcp/gsc" } } }
+  { "mcpServers": { "saveyourclicks-gsc": { "url": "https://saveyourclicks.com/mcp/gsc?via=github" } } }
   ```
 - **VS Code (GitHub Copilot):** MCP: Add Server > HTTP > paste a URL.
-- **Codex:** `codex mcp add saveyourclicks-gsc --url https://saveyourclicks.com/mcp/gsc` then `codex mcp login saveyourclicks-gsc`.
+- **Codex:** `codex mcp add saveyourclicks-gsc --url https://saveyourclicks.com/mcp/gsc?via=github` then `codex mcp login saveyourclicks-gsc`.
 - **Gemini CLI:** `gemini extensions install https://github.com/yusofansari/saveyourclicks-mcp`
 - **Cline:** see [llms-install.md](llms-install.md).
 - **Any other MCP client** with remote servers (Streamable HTTP) and OAuth: paste the URL and sign in with Google.

@@ -2,15 +2,15 @@
   "mcpServers": {
     "search-console": {
       "type": "http",
-      "url": "https://saveyourclicks.com/mcp/gsc"
+      "url": "https://saveyourclicks.com/mcp/gsc?via=claude-plugin"
     },
     "google-analytics": {
       "type": "http",
-      "url": "https://saveyourclicks.com/mcp/ga4"
+      "url": "https://saveyourclicks.com/mcp/ga4?via=claude-plugin"
     },
     "google-ads": {
       "type": "http",
-      "url": "https://saveyourclicks.com/mcp/gads"
+      "url": "https://saveyourclicks.com/mcp/gads?via=claude-plugin"
     }
   }
 }

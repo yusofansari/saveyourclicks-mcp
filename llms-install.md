@@ -6,23 +6,23 @@ Google account in the browser.
 
 | Server name | URL | What it gives |
 |---|---|---|
-| saveyourclicks-gsc | https://saveyourclicks.com/mcp/gsc | Google Search Console, read-only |
-| saveyourclicks-gsc-full | https://saveyourclicks.com/mcp/gsc-full | Google Search Console with confirmed sitemap and property changes (use instead of saveyourclicks-gsc, not both) |
-| saveyourclicks-ga4 | https://saveyourclicks.com/mcp/ga4 | Google Analytics 4, read-only |
-| saveyourclicks-gads | https://saveyourclicks.com/mcp/gads | Google Ads, reports plus confirmed changes |
+| saveyourclicks-gsc | https://saveyourclicks.com/mcp/gsc?via=cline | Google Search Console, read-only |
+| saveyourclicks-gsc-full | https://saveyourclicks.com/mcp/gsc-full?via=cline | Google Search Console with confirmed sitemap and property changes (use instead of saveyourclicks-gsc, not both) |
+| saveyourclicks-ga4 | https://saveyourclicks.com/mcp/ga4?via=cline | Google Analytics 4, read-only |
+| saveyourclicks-gads | https://saveyourclicks.com/mcp/gads?via=cline | Google Ads, reports plus confirmed changes |
 
 Ask the user which of these they want. Add only those.
 
 ## Cline (VS Code or JetBrains extension)
 1. Open the Cline panel > MCP Servers > Remote Servers.
-2. Server Name: `saveyourclicks-gsc`; Server URL: `https://saveyourclicks.com/mcp/gsc`; Transport: Streamable HTTP. Add Server.
+2. Server Name: `saveyourclicks-gsc`; Server URL: `https://saveyourclicks.com/mcp/gsc?via=cline`; Transport: Streamable HTTP. Add Server.
    Or add this to `cline_mcp_settings.json` (set `type` explicitly; a missing type means the legacy SSE transport):
 ```json
 {
   "mcpServers": {
     "saveyourclicks-gsc": {
       "type": "streamableHttp",
-      "url": "https://saveyourclicks.com/mcp/gsc",
+      "url": "https://saveyourclicks.com/mcp/gsc?via=cline",
       "disabled": false,
       "autoApprove": []
     }
@@ -35,7 +35,7 @@ Ask the user which of these they want. Add only those.
 
 ## Cline CLI
 ```bash
-cline mcp add saveyourclicks-gsc https://saveyourclicks.com/mcp/gsc --transport http --yes
+cline mcp add saveyourclicks-gsc https://saveyourclicks.com/mcp/gsc?via=cline --transport http --yes
 cline mcp            # choose the server > Authorize OAuth
 ```
 
