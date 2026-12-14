@@ -45,6 +45,6 @@ Ask: "List my Search Console properties" (Search Console), "List my GA4 properti
 
 ## Notes
 - No environment variables, tokens or local files are needed.
-- If Google shows "Google hasn't verified this app" (Google Analytics and Google Ads while Google's review is pending),
+- If Google shows "Google hasn't verified this app" (Google Analytics while Google's review is pending),
   the user can choose Advanced > Go to SaveYourClicks.
 - Privacy: report data is not stored (https://saveyourclicks.com/privacy/). Support: support@saveyourclicks.com.
