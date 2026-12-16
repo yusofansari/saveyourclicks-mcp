@@ -11,10 +11,10 @@ at the hosted connectors. The server code itself is open source in separate repo
 
 | Connector | URL | Tools | Docs |
 |---|---|---|---|
-| Search Console (read-only) | `https://saveyourclicks.com/mcp/gsc?via=github` | 45 (45 read) | [docs](https://saveyourclicks.com/mcp/google-search-console/) |
-| Search Console (full access) | `https://saveyourclicks.com/mcp/gsc-full?via=github` | 47 (43 read, 4 write) | [docs](https://saveyourclicks.com/mcp/google-search-console/) |
-| Google Analytics 4 | `https://saveyourclicks.com/mcp/ga4?via=github` | 46 (46 read) | [docs](https://saveyourclicks.com/mcp/google-analytics/) |
-| Google Ads | `https://saveyourclicks.com/mcp/gads?via=github` | 62 (52 read, 10 write) | [docs](https://saveyourclicks.com/mcp/google-ads/) |
+| Search Console (read-only) | `https://saveyourclicks.com/mcp/gsc?via=github` | 36 (36 read) | [docs](https://saveyourclicks.com/mcp/google-search-console/) |
+| Search Console (full access) | `https://saveyourclicks.com/mcp/gsc-full?via=github` | 38 (34 read, 4 write) | [docs](https://saveyourclicks.com/mcp/google-search-console/) |
+| Google Analytics 4 | `https://saveyourclicks.com/mcp/ga4?via=github` | 27 (27 read) | [docs](https://saveyourclicks.com/mcp/google-analytics/) |
+| Google Ads | `https://saveyourclicks.com/mcp/gads?via=github` | 49 (39 read, 10 write) | [docs](https://saveyourclicks.com/mcp/google-ads/) |
 
 The plugin manifests add three servers: Search Console (read-only), Google Analytics 4 and Google Ads. The full-access
 Search Console connector has the same reports plus sitemap and property changes; add its URL by hand if you want it
