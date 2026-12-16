@@ -9,6 +9,7 @@ Google account in the browser.
 | saveyourclicks-gsc | https://saveyourclicks.com/mcp/gsc?via=cline | Google Search Console, read-only |
 | saveyourclicks-gsc-full | https://saveyourclicks.com/mcp/gsc-full?via=cline | Google Search Console with confirmed sitemap and property changes (use instead of saveyourclicks-gsc, not both) |
 | saveyourclicks-ga4 | https://saveyourclicks.com/mcp/ga4?via=cline | Google Analytics 4, read-only |
+| saveyourclicks-ga4-full | https://saveyourclicks.com/mcp/ga4-full?via=cline | Google Analytics 4 with confirmed changes to key events, custom dimensions and metrics, data retention, data streams, Google Ads links and properties (use instead of saveyourclicks-ga4, not both) |
 | saveyourclicks-gads | https://saveyourclicks.com/mcp/gads?via=cline | Google Ads, reports plus confirmed changes |
 
 Ask the user which of these they want. Add only those.
@@ -31,7 +32,7 @@ Ask the user which of these they want. Add only those.
 ```
 3. Repeat for the other servers the user wants, with their names and URLs.
 4. The first tool call starts the Google sign-in in the browser. The user picks their Google account and approves
-   the read-only access (or write access for saveyourclicks-gsc-full and saveyourclicks-gads).
+   the read-only access (or write access for saveyourclicks-gsc-full, saveyourclicks-ga4-full and saveyourclicks-gads).
 
 ## Cline CLI
 ```bash
@@ -45,5 +46,6 @@ Ask: "List my Search Console properties" (Search Console), "List my GA4 properti
 
 ## Notes
 - No environment variables, tokens or local files are needed.
-- Sign-in shows Google's usual consent screen for all of these servers, with no "unverified app" warning.
+- If Google shows "Google hasn't verified this app" (saveyourclicks-ga4-full while Google reviews its write
+  access; Google also limits it to 100 users until then), the user can choose Advanced > Go to saveyourclicks.com.
 - Privacy: report data is not stored (https://saveyourclicks.com/privacy/). Support: support@saveyourclicks.com.
